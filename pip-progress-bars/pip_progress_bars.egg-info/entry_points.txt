@@ -1,0 +1,3 @@
+[console_scripts]
+pip-fancy = pip_progress_bars.cli:main
+ppip = pip_progress_bars.cli:main

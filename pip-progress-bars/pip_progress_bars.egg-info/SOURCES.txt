@@ -1,0 +1,15 @@
+LICENSE
+MANIFEST.in
+README.md
+pyproject.toml
+requirements.txt
+setup.py
+pip_progress_bars/__init__.py
+pip_progress_bars/cli.py
+pip_progress_bars/progress_bars.py
+pip_progress_bars.egg-info/PKG-INFO
+pip_progress_bars.egg-info/SOURCES.txt
+pip_progress_bars.egg-info/dependency_links.txt
+pip_progress_bars.egg-info/entry_points.txt
+pip_progress_bars.egg-info/requires.txt
+pip_progress_bars.egg-info/top_level.txt

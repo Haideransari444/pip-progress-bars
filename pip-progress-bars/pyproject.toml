@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=45", "wheel", "setuptools_scm[toml]>=6.2"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pip-progress-bars"
+version = "1.0.0"
+description = "Beautiful animated progress bars for pip installations build by Muzammil Haider"
+readme = "README.md"
+requires-python = ">=3.7"
+license = {text = "MIT"}
+authors = [
+    {name = "Muzammil Haider", email = "muzamilhaider444@gmail.com"}
+]
+keywords = ["pip", "progress", "bar", "animation", "terminal", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.7",
+    "Programming Language :: Python :: 3.8",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "pip>=20.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/Haideransari444/pip-progress-bars"
+Documentation = "https://github.com/Haideransari444/pip-progress-bars"
+Repository = "https://github.com/Haideransari444/pip-progress-bars"
+"Bug Tracker" = "https://github.com/Haideransari444/pip-progress-bars/issues"
+
+[project.scripts]
+ppip = "pip_progress_bars.cli:main"
+pip-fancy = "pip_progress_bars.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pip_progress_bars*"]
+exclude = ["tests*"]
